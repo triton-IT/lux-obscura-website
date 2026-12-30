@@ -3,16 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Lux Obscura — Montage vidéo local, de la parole au plan</title>
+    <title>Lux Obscura — Le montage vidéo, sans détour</title>
     <meta
       name="description"
-      content="Lux Obscura est un logiciel desktop de montage vidéo local : médias, parole et texte, montage, couleur SDR, audio et livraison. Windows 11 x64 et macOS arm64, sans compte."
+      content="Lux Obscura est le logiciel de montage vidéo d’Ars Aeterna : parole, multicam, formats courts. Un outil local, simple et direct, pour monter, écouter, corriger et livrer."
     />
     <meta name="theme-color" content="#090b0f" />
-    <meta property="og:title" content="Lux Obscura — Le plan, la parole, la lumière, le temps" />
+    <meta property="og:title" content="Lux Obscura — Le montage vidéo, sans détour" />
     <meta
       property="og:description"
-      content="Un logiciel de montage vidéo local pour la parole, le multicam et les formats courts — mesuré, réversible, sans compte."
+      content="Une parole, plusieurs caméras, un format court. Un logiciel de montage local, sans compte et sans nuage."
     />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fr_FR" />
@@ -27,7 +27,7 @@
         "name": "Lux Obscura",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Windows 11 x64, macOS arm64",
-        "description": "Logiciel desktop de montage vidéo local : médias, parole et texte, montage, couleur SDR, audio et livraison.",
+        "description": "Logiciel de montage vidéo local pour la parole, le multicam et les formats courts.",
         "author": {
           "@type": "Organization",
           "name": "Ars Aeterna"
@@ -51,16 +51,15 @@
         </a>
 
         <nav class="nav" id="navigation" aria-label="Navigation principale">
-          <a class="nav__link" href="#outil"><span>01</span>L’outil</a>
-          <a class="nav__link" href="#espaces"><span>02</span>Les espaces</a>
-          <a class="nav__link" href="#capacites"><span>03</span>Capacités</a>
-          <a class="nav__link" href="#perimetre"><span>04</span>Périmètre</a>
-          <a class="nav__link" href="#assistance"><span>05</span>Assistance</a>
-          <a class="nav__link" href="#essayer"><span>06</span>Essayer</a>
+          <a class="nav__link" href="#intention"><span>01</span>L’intention</a>
+          <a class="nav__link" href="#capacites"><span>02</span>Ce qu’il fait</a>
+          <a class="nav__link" href="#perimetre"><span>03</span>Ce qu’il ne fait pas</a>
+          <a class="nav__link" href="#essayer"><span>04</span>Essayer</a>
+          <a class="nav__link" href="#contact"><span>05</span>Contact</a>
         </nav>
 
         <div class="header__actions">
-          <a class="button header__contact" href="#contact">Nous écrire <span class="button__arrow">→</span></a>
+          <a class="button header__contact" href="#contact">Écrivez-nous <span class="button__arrow">→</span></a>
           <button
             class="nav-toggle"
             type="button"
@@ -75,437 +74,254 @@
     </header>
 
     <main id="contenu">
-      <section class="hero">
-        <div class="wrap hero__grid">
-          <div class="hero__copy">
-            <p class="eyebrow" data-reveal>Lux Obscura — montage vidéo local</p>
-
-            <h1 class="hero__title hero__title--poem" data-reveal style="--delay: 60ms">
-              <span>Le plan,</span>
-              <span>la parole,</span>
-              <span>la lumière,</span>
-              <span>le temps<span class="dot">.</span></span>
-            </h1>
-
-            <p class="hero__lede" data-reveal style="--delay: 120ms">
-              Un logiciel desktop pour importer, monter, transcrire, corriger et livrer.
-              <strong>Local d’abord, mesuré et réversible</strong> : la parole, le multicam et les
-              formats courts, sans compte ni détour.
-            </p>
-
-            <div class="hero__actions" data-reveal style="--delay: 180ms">
-              <a class="button button--gold" href="#outil">
-                Découvrir l’outil <span class="button__arrow">→</span>
-              </a>
-              <a class="button button--quiet" href="#essayer">Demander à l’essayer</a>
-            </div>
-
-            <div class="hero__meta" data-reveal style="--delay: 240ms">
-              <span>Windows 11 · macOS arm64</span>
-              <span>Projets locaux versionnés</span>
-              <span>Sans compte</span>
-            </div>
-          </div>
-
-          <figure class="studio studio--nle" data-reveal style="--delay: 140ms">
-            <div class="studio__chrome" aria-hidden="true">
-              <span class="studio__wordmark">LUX·OBSCURA</span>
-              <span class="studio__doc">Documentaire 01 <i></i></span>
-              <span class="studio__chrome-spacer"></span>
-              <span class="studio__chrome-tab">Entretien</span>
-              <span class="studio__chrome-plus">+</span>
-            </div>
-
-            <div class="studio__spaces" aria-hidden="true">
-              <span>Setup</span>
-              <span>Media</span>
-              <span>Generate</span>
-              <span class="is-active">Edit</span>
-              <span>Color</span>
-              <span>Audio</span>
-              <span>Export</span>
-            </div>
-
-            <div class="studio__body">
-              <div class="studio__rail" aria-hidden="true">
-                <span class="studio__tool studio__tool--select"></span>
-                <span class="studio__tool studio__tool--node"></span>
-                <span class="studio__tool studio__tool--pen"></span>
-                <span class="studio__tool studio__tool--text">T</span>
-                <span class="studio__tool studio__tool--shape"></span>
-                <span class="studio__tool studio__tool--hand"></span>
-              </div>
-
-              <div class="studio__canvas" aria-hidden="true">
-                <svg viewBox="0 0 560 470" preserveAspectRatio="xMidYMid meet">
-                  <rect class="nle-frame" x="16" y="14" width="244" height="137" />
-                  <rect class="nle-safe" x="31" y="34" width="214" height="103" />
-                  <line class="nle-horizon" x1="28" y1="103" x2="248" y2="103" />
-                  <path class="nle-subject" d="M108 137 C110 112 121 100 138 100 C155 100 166 112 168 137 Z" />
-                  <circle class="nle-subject" cx="138" cy="78" r="12" />
-                  <text class="nle-timecode" x="24" y="28">00:04:12:08</text>
-                  <text class="nle-meta" x="252" y="28" text-anchor="end">PROGRAM</text>
-                  <text class="nle-meta" x="24" y="146">1920×1080 · 25 IPS</text>
-                  <text class="nle-meta nle-meta--gold" x="252" y="146" text-anchor="end">REC.709</text>
-
-                  <text class="nle-label nle-label--gold" x="274" y="26">SÉQUENCE 01 / MONTAGE</text>
-                  <text class="nle-label" x="544" y="26" text-anchor="end">25 IPS</text>
-                  <text class="nle-bigtime" x="274" y="66">00:04:12:08</text>
-                  <text class="nle-meta" x="274" y="86">PLAN 04 · A001_C012</text>
-                  <line class="nle-rule" x1="274" y1="98" x2="544" y2="98" />
-                  <text class="nle-meta" x="274" y="116">V1 · IMAGE</text>
-                  <text class="nle-meta" x="544" y="116" text-anchor="end">OPACITÉ 100 %</text>
-                  <text class="nle-meta" x="274" y="132">A1 · VOIX OFF</text>
-                  <text class="nle-meta" x="544" y="132" text-anchor="end">−6,0 dB</text>
-                  <text class="nle-meta" x="274" y="148">S-T · FR</text>
-                  <text class="nle-meta nle-meta--gold" x="544" y="148" text-anchor="end">SRT</text>
-
-                  <text class="nle-ruler-label" x="48" y="167">00:00</text>
-                  <text class="nle-ruler-label" x="172" y="167" text-anchor="middle">00:02</text>
-                  <text class="nle-ruler-label" x="296" y="167" text-anchor="middle">00:04</text>
-                  <text class="nle-ruler-label" x="420" y="167" text-anchor="middle">00:06</text>
-                  <text class="nle-ruler-label" x="544" y="167" text-anchor="end">00:08</text>
-                  <line class="nle-ruler" x1="48" y1="174" x2="544" y2="174" />
-                  <line class="nle-tick" x1="48" y1="174" x2="48" y2="184" />
-                  <line class="nle-tick" x1="110" y1="174" x2="110" y2="179" />
-                  <line class="nle-tick" x1="172" y1="174" x2="172" y2="184" />
-                  <line class="nle-tick" x1="234" y1="174" x2="234" y2="179" />
-                  <line class="nle-tick" x1="296" y1="174" x2="296" y2="184" />
-                  <line class="nle-tick" x1="358" y1="174" x2="358" y2="179" />
-                  <line class="nle-tick" x1="420" y1="174" x2="420" y2="184" />
-                  <line class="nle-tick" x1="482" y1="174" x2="482" y2="179" />
-                  <line class="nle-tick" x1="544" y1="174" x2="544" y2="184" />
-
-                  <text class="nle-label" x="10" y="221">V2</text>
-                  <rect class="nle-lane" x="48" y="188" width="492" height="56" />
-                  <rect class="nle-clip" x="54" y="192" width="130" height="48" />
-                  <text class="nle-clip-label" x="62" y="209">HABILLAGE</text>
-                  <rect class="nle-clip" x="190" y="192" width="112" height="48" />
-                  <rect class="nle-clip" x="416" y="192" width="118" height="48" />
-
-                  <text class="nle-label" x="10" y="284">V1</text>
-                  <rect class="nle-lane" x="48" y="251" width="492" height="56" />
-                  <rect class="nle-clip nle-clip--gold" x="54" y="255" width="214" height="48" />
-                  <text class="nle-clip-label nle-clip-label--gold" x="66" y="272">A001_C012</text>
-                  <rect class="nle-handle" x="52" y="269" width="4" height="20" />
-                  <rect class="nle-handle" x="266" y="269" width="4" height="20" />
-                  <rect class="nle-clip" x="274" y="255" width="150" height="48" />
-                  <text class="nle-clip-label" x="282" y="272">A002_C003</text>
-                  <rect class="nle-clip" x="430" y="255" width="108" height="48" />
-                  <text class="nle-clip-label" x="438" y="272">B-ROLL</text>
-
-                  <text class="nle-label" x="10" y="347">A1</text>
-                  <rect class="nle-lane" x="48" y="314" width="492" height="56" />
-                  <rect class="nle-clip nle-clip--audio" x="54" y="318" width="214" height="48" />
-                  <path class="nle-wave" d="M58 345.6 L62 333.5 L68 348.3 L72 331.8 L78 345.7 L82 334.8 L88 347.7 L94 333.3 L98 345.5 L102 329.9 L108 349.1 L112 335.0 L116 346.0 L120 330.3 L125 347.2 L131 331.0 L137 346.7 L143 329.3 L147 350.1 L151 335.9 L157 345.4 L163 330.6 L168 346.9 L174 332.0 L180 348.0 L185 331.3 L189 350.0 L193 331.2 L198 350.7 L202 331.0 L206 348.4 L211 334.1 L215 347.3 L221 335.5 L225 346.8 L229 336.0 L235 349.3 L239 335.8 L243 346.6 L248 332.2 L253 347.5 L257 333.9 L261 344.6" />
-                  <rect class="nle-clip nle-clip--audio" x="274" y="318" width="150" height="48" />
-                  <path class="nle-wave" d="M278 345.6 L282 333.9 L286 344.0 L290 334.1 L294 349.4 L298 336.3 L304 346.2 L308 335.9 L314 343.9 L318 330.3 L322 347.3 L328 336.2 L332 343.8 L336 334.6 L340 347.0 L345 332.9 L349 344.2 L353 334.1 L357 347.2 L361 333.3 L367 348.6 L373 332.7 L379 345.9 L383 331.3 L387 344.0 L392 333.1 L397 348.2 L402 332.5 L406 344.3 L412 335.4 L417 344.5" />
-                  <rect class="nle-clip nle-clip--audio" x="430" y="318" width="108" height="48" />
-                  <path class="nle-wave" d="M434 345.8 L440 334.2 L444 344.2 L450 333.2 L454 343.7 L459 336.0 L463 346.6 L469 331.2 L473 346.8 L477 336.5 L481 348.3 L485 332.3 L490 345.7 L494 333.8 L499 346.1 L503 334.2 L508 345.5 L512 332.7 L517 347.6 L522 336.7 L526 345.5 L531 334.6" />
-
-                  <text class="nle-label" x="10" y="410">S-T</text>
-                  <rect class="nle-lane" x="48" y="377" width="492" height="56" />
-                  <rect class="nle-caption" x="54" y="389" width="92" height="30" />
-                  <rect class="nle-caption" x="154" y="389" width="116" height="30" />
-                  <rect class="nle-caption" x="278" y="389" width="100" height="30" />
-                  <rect class="nle-caption" x="386" y="389" width="72" height="30" />
-                  <rect class="nle-caption" x="466" y="389" width="68" height="30" />
-
-                  <line class="nle-playhead" x1="300.5" y1="170" x2="300.5" y2="440" />
-                  <polygon class="nle-playhead-head" points="294,160 307,160 300.5,170" />
-                </svg>
-              </div>
-
-              <div class="studio__side" aria-hidden="true">
-                <div class="studio__type studio__type--timecode">
-                  <span>00:04</span>
-                  <small>SÉQUENCE 01</small>
-                </div>
-                <div class="studio__inks">
-                  <i style="--c: #88a3b3"></i>
-                  <i style="--c: #8bad94"></i>
-                  <i style="--c: #c8a978"></i>
-                  <i style="--c: #aa9dc0"></i>
-                  <i style="--c: #d7b06a"></i>
-                  <i style="--c: #e5e7eb"></i>
-                </div>
-                <div class="studio__structure">
-                  <div class="studio__structure-head">Pistes</div>
-                  <div class="studio__node"><i></i>V2 · habillage<span>3</span></div>
-                  <div class="studio__node is-active"><i></i>V1 · image<span>3</span></div>
-                  <div class="studio__node"><i></i>A1 · parole<span>3</span></div>
-                  <div class="studio__node"><i></i>S-T · texte<span>5</span></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="studio__foot" aria-hidden="true">
-              <span>LUX OBSCURA / SÉQUENCE 01</span>
-              <span>VUE MONTAGE</span>
-              <span>REC.709 · 25 IPS</span>
-            </div>
-            <figcaption class="studio__caption">
-              Schéma de la vue Montage : programme, timeline, pistes et sous-titres — pas une capture d’écran.
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section" id="outil">
+      <section class="page-hero">
         <div class="wrap">
-          <div class="section-head" data-reveal>
-            <div class="section-head__aside">
-              <span class="section-head__index">01 / L’OUTIL</span>
-            </div>
+          <nav class="breadcrumb" aria-label="Fil d’Ariane">
+            <a href="https://triton-it.github.io/ars-aeterna-website/">Ars Aeterna</a>
+            <a href="https://triton-it.github.io/ars-aeterna-website/#suite">Les logiciels</a>
+            <span aria-current="page">Lux Obscura</span>
+          </nav>
+
+          <div class="page-hero__grid">
             <div>
-              <h2 class="section-head__title">Le montage d’abord. Le reste suit.</h2>
-              <div class="section-head__body">
-                <p>
-                  Lux Obscura est un logiciel desktop de montage vidéo et sonore, pensé pour trois
-                  terrains : <strong>la parole</strong> (interview, documentaire court),
-                  <strong>le multicam</strong> (spectacle, événement, podcast vidéo) et
-                  <strong>les contenus courts</strong> (social, corporate).
-                </p>
+              <p class="eyebrow" data-reveal>Image en mouvement</p>
+
+              <h1 class="page-hero__title" data-reveal style="--delay: 60ms">Lux Obscura</h1>
+
+              <p class="page-hero__lede" data-reveal style="--delay: 120ms">
+                <strong>Le montage vidéo, sans détour.</strong> Une parole, plusieurs caméras, un
+                format court : on monte, on écoute, on corrige, on livre — et le logiciel se fait
+                oublier.
+              </p>
+
+              <div class="hero__actions" data-reveal style="--delay: 180ms">
+                <a class="button button--gold" href="#capacites">
+                  Voir ce qu’il fait <span class="button__arrow">→</span>
+                </a>
+                <a class="button button--quiet" href="#essayer">Demander à l’essayer</a>
               </div>
             </div>
+
+            <figure class="studio studio--nle" data-reveal style="--delay: 100ms">
+              <div class="studio__chrome" aria-hidden="true">
+                <span class="studio__wordmark">LUX·OBSCURA</span>
+                <span class="studio__doc">Documentaire 01 <i></i></span>
+                <span class="studio__chrome-spacer"></span>
+                <span class="studio__chrome-tab">Entretien</span>
+                <span class="studio__chrome-plus">+</span>
+              </div>
+
+              <div class="studio__spaces" aria-hidden="true">
+                <span>Setup</span>
+                <span>Media</span>
+                <span>Generate</span>
+                <span class="is-active">Edit</span>
+                <span>Color</span>
+                <span>Audio</span>
+                <span>Export</span>
+              </div>
+
+              <div class="studio__body">
+                <div class="studio__rail" aria-hidden="true">
+                  <span class="studio__tool studio__tool--select"></span>
+                  <span class="studio__tool studio__tool--node"></span>
+                  <span class="studio__tool studio__tool--pen"></span>
+                  <span class="studio__tool studio__tool--text">T</span>
+                  <span class="studio__tool studio__tool--shape"></span>
+                  <span class="studio__tool studio__tool--hand"></span>
+                </div>
+
+                <div class="studio__canvas" aria-hidden="true">
+                  <svg viewBox="0 0 560 470" preserveAspectRatio="xMidYMid meet">
+                    <rect class="nle-frame" x="16" y="14" width="244" height="137" />
+                    <rect class="nle-safe" x="31" y="34" width="214" height="103" />
+                    <line class="nle-horizon" x1="28" y1="103" x2="248" y2="103" />
+                    <path class="nle-subject" d="M108 137 C110 112 121 100 138 100 C155 100 166 112 168 137 Z" />
+                    <circle class="nle-subject" cx="138" cy="78" r="12" />
+                    <text class="nle-timecode" x="24" y="28">00:04:12:08</text>
+                    <text class="nle-meta" x="252" y="28" text-anchor="end">PROGRAM</text>
+                    <text class="nle-meta" x="24" y="146">1920×1080 · 25 IPS</text>
+                    <text class="nle-meta nle-meta--gold" x="252" y="146" text-anchor="end">REC.709</text>
+
+                    <text class="nle-label nle-label--gold" x="274" y="26">SÉQUENCE 01 / MONTAGE</text>
+                    <text class="nle-label" x="544" y="26" text-anchor="end">25 IPS</text>
+                    <text class="nle-bigtime" x="274" y="66">00:04:12:08</text>
+                    <text class="nle-meta" x="274" y="86">PLAN 04 · A001_C012</text>
+                    <line class="nle-rule" x1="274" y1="98" x2="544" y2="98" />
+                    <text class="nle-meta" x="274" y="116">V1 · IMAGE</text>
+                    <text class="nle-meta" x="544" y="116" text-anchor="end">OPACITÉ 100 %</text>
+                    <text class="nle-meta" x="274" y="132">A1 · VOIX OFF</text>
+                    <text class="nle-meta" x="544" y="132" text-anchor="end">−6,0 dB</text>
+                    <text class="nle-meta" x="274" y="148">S-T · FR</text>
+                    <text class="nle-meta nle-meta--gold" x="544" y="148" text-anchor="end">SRT</text>
+
+                    <text class="nle-ruler-label" x="48" y="167">00:00</text>
+                    <text class="nle-ruler-label" x="172" y="167" text-anchor="middle">00:02</text>
+                    <text class="nle-ruler-label" x="296" y="167" text-anchor="middle">00:04</text>
+                    <text class="nle-ruler-label" x="420" y="167" text-anchor="middle">00:06</text>
+                    <text class="nle-ruler-label" x="544" y="167" text-anchor="end">00:08</text>
+                    <line class="nle-ruler" x1="48" y1="174" x2="544" y2="174" />
+                    <line class="nle-tick" x1="48" y1="174" x2="48" y2="184" />
+                    <line class="nle-tick" x1="110" y1="174" x2="110" y2="179" />
+                    <line class="nle-tick" x1="172" y1="174" x2="172" y2="184" />
+                    <line class="nle-tick" x1="234" y1="174" x2="234" y2="179" />
+                    <line class="nle-tick" x1="296" y1="174" x2="296" y2="184" />
+                    <line class="nle-tick" x1="358" y1="174" x2="358" y2="179" />
+                    <line class="nle-tick" x1="420" y1="174" x2="420" y2="184" />
+                    <line class="nle-tick" x1="482" y1="174" x2="482" y2="179" />
+                    <line class="nle-tick" x1="544" y1="174" x2="544" y2="184" />
+
+                    <text class="nle-label" x="10" y="221">V2</text>
+                    <rect class="nle-lane" x="48" y="188" width="492" height="56" />
+                    <rect class="nle-clip" x="54" y="192" width="130" height="48" />
+                    <text class="nle-clip-label" x="62" y="209">HABILLAGE</text>
+                    <rect class="nle-clip" x="190" y="192" width="112" height="48" />
+                    <rect class="nle-clip" x="416" y="192" width="118" height="48" />
+
+                    <text class="nle-label" x="10" y="284">V1</text>
+                    <rect class="nle-lane" x="48" y="251" width="492" height="56" />
+                    <rect class="nle-clip nle-clip--gold" x="54" y="255" width="214" height="48" />
+                    <text class="nle-clip-label nle-clip-label--gold" x="66" y="272">A001_C012</text>
+                    <rect class="nle-handle" x="52" y="269" width="4" height="20" />
+                    <rect class="nle-handle" x="266" y="269" width="4" height="20" />
+                    <rect class="nle-clip" x="274" y="255" width="150" height="48" />
+                    <text class="nle-clip-label" x="282" y="272">A002_C003</text>
+                    <rect class="nle-clip" x="430" y="255" width="108" height="48" />
+                    <text class="nle-clip-label" x="438" y="272">B-ROLL</text>
+
+                    <text class="nle-label" x="10" y="347">A1</text>
+                    <rect class="nle-lane" x="48" y="314" width="492" height="56" />
+                    <rect class="nle-clip nle-clip--audio" x="54" y="318" width="214" height="48" />
+                    <path class="nle-wave" d="M58 345.6 L62 333.5 L68 348.3 L72 331.8 L78 345.7 L82 334.8 L88 347.7 L94 333.3 L98 345.5 L102 329.9 L108 349.1 L112 335.0 L116 346.0 L120 330.3 L125 347.2 L131 331.0 L137 346.7 L143 329.3 L147 350.1 L151 335.9 L157 345.4 L163 330.6 L168 346.9 L174 332.0 L180 348.0 L185 331.3 L189 350.0 L193 331.2 L198 350.7 L202 331.0 L206 348.4 L211 334.1 L215 347.3 L221 335.5 L225 346.8 L229 336.0 L235 349.3 L239 335.8 L243 346.6 L248 332.2 L253 347.5 L257 333.9 L261 344.6" />
+                    <rect class="nle-clip nle-clip--audio" x="274" y="318" width="150" height="48" />
+                    <path class="nle-wave" d="M278 345.6 L282 333.9 L286 344.0 L290 334.1 L294 349.4 L298 336.3 L304 346.2 L308 335.9 L314 343.9 L318 330.3 L322 347.3 L328 336.2 L332 343.8 L336 334.6 L340 347.0 L345 332.9 L349 344.2 L353 334.1 L357 347.2 L361 333.3 L367 348.6 L373 332.7 L379 345.9 L383 331.3 L387 344.0 L392 333.1 L397 348.2 L402 332.5 L406 344.3 L412 335.4 L417 344.5" />
+                    <rect class="nle-clip nle-clip--audio" x="430" y="318" width="108" height="48" />
+                    <path class="nle-wave" d="M434 345.8 L440 334.2 L444 344.2 L450 333.2 L454 343.7 L459 336.0 L463 346.6 L469 331.2 L473 346.8 L477 336.5 L481 348.3 L485 332.3 L490 345.7 L494 333.8 L499 346.1 L503 334.2 L508 345.5 L512 332.7 L517 347.6 L522 336.7 L526 345.5 L531 334.6" />
+
+                    <text class="nle-label" x="10" y="410">S-T</text>
+                    <rect class="nle-lane" x="48" y="377" width="492" height="56" />
+                    <rect class="nle-caption" x="54" y="389" width="92" height="30" />
+                    <rect class="nle-caption" x="154" y="389" width="116" height="30" />
+                    <rect class="nle-caption" x="278" y="389" width="100" height="30" />
+                    <rect class="nle-caption" x="386" y="389" width="72" height="30" />
+                    <rect class="nle-caption" x="466" y="389" width="68" height="30" />
+
+                    <line class="nle-playhead" x1="300.5" y1="170" x2="300.5" y2="440" />
+                    <polygon class="nle-playhead-head" points="294,160 307,160 300.5,170" />
+                  </svg>
+                </div>
+
+                <div class="studio__side" aria-hidden="true">
+                  <div class="studio__type studio__type--timecode">
+                    <span>00:04</span>
+                    <small>SÉQUENCE 01</small>
+                  </div>
+                  <div class="studio__inks">
+                    <i style="--c: #88a3b3"></i>
+                    <i style="--c: #8bad94"></i>
+                    <i style="--c: #c8a978"></i>
+                    <i style="--c: #aa9dc0"></i>
+                    <i style="--c: #d7b06a"></i>
+                    <i style="--c: #e5e7eb"></i>
+                  </div>
+                  <div class="studio__structure">
+                    <div class="studio__structure-head">Pistes</div>
+                    <div class="studio__node"><i></i>V2 · habillage<span>3</span></div>
+                    <div class="studio__node is-active"><i></i>V1 · image<span>3</span></div>
+                    <div class="studio__node"><i></i>A1 · parole<span>3</span></div>
+                    <div class="studio__node"><i></i>S-T · texte<span>5</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="studio__foot" aria-hidden="true">
+                <span>LUX OBSCURA / SÉQUENCE 01</span>
+                <span>VUE MONTAGE</span>
+                <span>REC.709 · 25 IPS</span>
+              </div>
+              <figcaption class="studio__caption">
+                Schéma de la vue Montage : programme, timeline, pistes et sous-titres — pas une capture d’écran.
+              </figcaption>
+            </figure>
           </div>
 
-          <div class="manifesto" data-reveal>
-            <p class="manifesto__statement">
-              Un montage ne pardonne pas <em>l’approximation.</em>
-            </p>
-            <div class="manifesto__body">
-              <p>
-                Le métier de montage vit dans le cœur déterministe ; les codecs, FFmpeg et les
-                entrées-sorties média restent dans une bibliothèque dédiée. L’interface n’expose que
-                des opérations natives, validées avant toute mutation.
-              </p>
-              <p>
-                Une action invalide est refusée avec un message explicite, jamais corrigée en
-                silence. Une valeur hors matrice, un consentement manquant, un média introuvable :
-                Lux s’arrête et le dit.
-              </p>
-              <p>
-                Un projet s’ouvre, se monte, s’enregistre et s’exporte
-                <strong>sans réseau et sans compte</strong>. Les projets et les médias restent des
-                fichiers locaux versionnés que vous possédez ; le cloud n’existe que sur
-                consentement daté, pour la génération de plans.
-              </p>
-              <span class="manifesto__signature">Lux Obscura — un produit Ars Aeterna</span>
+          <dl class="page-hero__meta" data-reveal style="--delay: 160ms">
+            <div class="meta-item">
+              <dt>Pour</dt>
+              <dd>La parole, le multicam, le format court</dd>
             </div>
-          </div>
-
-          <dl class="facts" data-reveal>
-            <div class="fact">
-              <dt>Plateformes</dt>
-              <dd>Windows 11 x64<br />macOS arm64</dd>
+            <div class="meta-item">
+              <dt>Territoire</dt>
+              <dd>Image en mouvement</dd>
             </div>
-            <div class="fact">
-              <dt>Projet</dt>
-              <dd>Format local <code>luxobscura-project</code><br />v1 à v10 migrées à l’ouverture</dd>
-            </div>
-            <div class="fact">
-              <dt>Échanges</dt>
-              <dd>MP4, MOV, MKV, WAV, SRT, WebVTT<br />OpenTimelineIO · rapport de pertes</dd>
-            </div>
-            <div class="fact">
-              <dt>Réseau</dt>
-              <dd>Aucun requis pour monter<br />Génération cloud sur consentement</dd>
+            <div class="meta-item">
+              <dt>Approche</dt>
+              <dd>Monter, écouter, corriger, livrer</dd>
             </div>
           </dl>
         </div>
       </section>
 
-      <section class="section" id="espaces">
+      <section class="product-section" id="intention">
         <div class="wrap">
-          <div class="section-head" data-reveal>
+          <div class="product-section__head" data-reveal>
             <div class="section-head__aside">
-              <span class="section-head__index">02 / LES ESPACES</span>
+              <span class="section-head__index">01 / L’INTENTION</span>
             </div>
-            <div>
-              <h2 class="section-head__title">Sept vues. Un seul projet.</h2>
-              <div class="section-head__body">
-                <p>
-                  L’interface se lit comme une chaîne de montage : Setup → Media → Generate → Edit →
-                  Color → Audio → Export. Chaque vue n’expose que les outils utiles au moment où
-                  vous y êtes ; le projet, l’historique et les médias restent les mêmes d’un bout à
-                  l’autre.
-                </p>
-              </div>
-            </div>
+            <h2 class="product-section__title">Un logiciel de montage. Pas un couteau suisse.</h2>
           </div>
 
-          <div class="spaces" data-reveal>
-            <article class="space">
-              <div class="space__top">
-                <span class="space__index">01</span>
-                <span class="space__name">Setup</span>
-              </div>
-              <h3 class="space__title">Le projet avant la première coupe.</h3>
-              <p class="space__body">
-                Identité du projet, propriétaire et membres en <code>lecture</code> ou
-                <code>edition</code>, format de séquence (16:9, 9:16, 1:1, 4:5 ou dimensions
-                personnalisées), pipeline SDR Rec.709, proxys et métadonnées. Un verrou consultatif
-                et une révision de base protègent chaque sauvegarde.
+          <div class="product-section__body" data-reveal>
+            <blockquote class="pullquote">
+              Monter, écouter, corriger, livrer. L’esprit reste libre.
+              <cite>— Lux Obscura</cite>
+            </blockquote>
+            <div>
+              <p>
+                Lux Obscura est né d’une idée simple : un outil qui fait le montage, et le fait bien.
+                <strong>La parole</strong> (interview, documentaire court),
+                <strong>le multicam</strong> (spectacle, événement, podcast vidéo) et
+                <strong>les formats courts</strong> (social, corporate). Trois terrains. Pas dix.
               </p>
-              <div class="cap__tags">
-                <span class="tag">Format de séquence</span>
-                <span class="tag">Droits</span>
-                <span class="tag">Rec.709</span>
-              </div>
-            </article>
-
-            <article class="space">
-              <div class="space__top">
-                <span class="space__index">02</span>
-                <span class="space__name">Media</span>
-              </div>
-              <h3 class="space__title">Ce qui entre, ce qui reste.</h3>
-              <p class="space__body">
-                Import fichier ou dossier, en lien ou copié dans le projet ; médiathèque avec
-                collections dynamiques, recherche, tri et colonnes configurables. Source viewer avec
-                timecode, In/Out, marqueurs et subclips ; inspecteur, métadonnées et provenance.
-                Proxys 540p ou 720p, VFR normalisé après accord explicite.
+              <p>
+                Le reste, il le laisse aux autres. Pas de compte à créer, pas de nuage qui décide à
+                votre place : les projets et les médias restent sur votre machine, dans des fichiers
+                qui vous appartiennent. On ouvre, on travaille, on ferme. Rien ne presse, rien ne
+                vous espionne.
               </p>
-              <div class="cap__tags">
-                <span class="tag">Import</span>
-                <span class="tag">Proxys</span>
-                <span class="tag">Collections</span>
-              </div>
-            </article>
-
-            <article class="space">
-              <div class="space__top">
-                <span class="space__index">03</span>
-                <span class="space__name">Generate</span>
-              </div>
-              <h3 class="space__title">Des plans, pas un film.</h3>
-              <p class="space__body">
-                Génération texte → vidéo ou image → vidéo via fal.ai, Kling 4.0 direct ou un runtime
-                local Wan 2.2. Catalogue de modèles publié par l’application, file persistante,
-                plafonds par job et par mois, consentement daté et provenance. Le plan importé est un
-                média comme un autre : Lux n’écrit jamais dans la timeline.
+              <p>
+                Et quand le logiciel peut donner un coup de main — transcrire, proposer une coupe,
+                générer un plan — il demande d’abord.
+                <strong>Il propose. C’est vous qui décidez.</strong>
               </p>
-              <div class="cap__tags">
-                <span class="tag">Texte → vidéo</span>
-                <span class="tag">File de jobs</span>
-                <span class="tag">Provenance</span>
-              </div>
-            </article>
-
-            <article class="space">
-              <div class="space__top">
-                <span class="space__index">04</span>
-                <span class="space__name">Edit</span>
-              </div>
-              <h3 class="space__title">Le temps, sans destruction.</h3>
-              <p class="space__body">
-                Timeline multi-pistes (vidéo, audio, data, captions) : insert, overwrite, append,
-                trim, ripple, split, marqueurs, keyframes et undo/redo. Titres multi-objets, presets
-                d’effets et de transitions, transcription et montage par texte, script scène/ligne,
-                sous-titres SRT/WebVTT.
-              </p>
-              <div class="cap__tags">
-                <span class="tag">Timeline</span>
-                <span class="tag">Transcript</span>
-                <span class="tag">Keyframes</span>
-              </div>
-            </article>
-
-            <article class="space">
-              <div class="space__top">
-                <span class="space__index">05</span>
-                <span class="space__name">Color</span>
-              </div>
-              <h3 class="space__title">La lumière, jusqu’au signal.</h3>
-              <p class="space__body">
-                Node graph avec primaries, roues, courbes, qualifier et looks ; LUT
-                <code>.cube</code>, stills de référence, scopes luma/RVB/vectorscope, comparaison et
-                inspection à 100 %. Tracking de sujet local. Tout reste en SDR Rec.709 : HDR, ACES
-                et wide gamut sont hors périmètre.
-              </p>
-              <div class="cap__tags">
-                <span class="tag">Nodes</span>
-                <span class="tag">Scopes</span>
-                <span class="tag">Sujet local</span>
-              </div>
-            </article>
-
-            <article class="space">
-              <div class="space__top">
-                <span class="space__index">06</span>
-                <span class="space__name">Audio</span>
-              </div>
-              <h3 class="space__title">L’équilibre, jusqu’au stem.</h3>
-              <p class="space__body">
-                Master stéréo ou 5.1, bus et routage, sends pré/post-fader, gain, pan, mute, solo,
-                automation de gain et de pan, meters par canal. Les stems par bus se règlent dans
-                Export ; les livraisons WAV PCM 48 kHz sortent en stéréo ou en 5.1.
-              </p>
-              <div class="cap__tags">
-                <span class="tag">Bus</span>
-                <span class="tag">Automation</span>
-                <span class="tag">5.1</span>
-              </div>
-            </article>
-
-            <article class="space">
-              <div class="space__top">
-                <span class="space__index">07</span>
-                <span class="space__name">Export</span>
-              </div>
-              <h3 class="space__title">Partir sans mauvaise surprise.</h3>
-              <p class="space__body">
-                Presets vidéo (YouTube 1080p, revue client, 720p, masters ProRes 4444 et FFV1), WAV
-                stéréo ou 5.1, sous-titres incrustés ou sidecars, timecode et fast start. Résumé
-                technique et préflight avant lancement, file de jobs avec reprise, rapport de
-                vérification du moteur.
-              </p>
-              <div class="cap__tags">
-                <span class="tag">Presets</span>
-                <span class="tag">Captions</span>
-                <span class="tag">Vérification</span>
-              </div>
-            </article>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="capacites">
+      <section class="product-section" id="capacites">
         <div class="wrap">
-          <div class="section-head" data-reveal>
+          <div class="product-section__head" data-reveal>
             <div class="section-head__aside">
-              <span class="section-head__index">03 / CAPACITÉS</span>
+              <span class="section-head__index">02 / CE QUE LUX FAIT</span>
             </div>
-            <div>
-              <h2 class="section-head__title">De la première source au livrable vérifié.</h2>
-              <div class="section-head__body">
-                <p>
-                  Ce que Lux expose aujourd’hui, sans astérisque caché. Les limites et les éléments
-                  non encore qualifiés sont publiés avec le logiciel et rappelés plus bas.
-                </p>
-              </div>
-            </div>
+            <h2 class="product-section__title">Du premier plan au fichier livré.</h2>
           </div>
 
           <div class="cap-grid" data-reveal>
             <article class="cap">
               <span class="cap__index">01</span>
               <div>
-                <h3 class="cap__title">Projet local &amp; continuité</h3>
+                <h3 class="cap__title">Monter</h3>
                 <p class="cap__body">
-                  Projets strictement locaux au format <code>luxobscura-project</code> version 10
-                  (<code>luxobscura.project.json</code> par défaut). L’ouverture accepte les versions
-                  1 à 10 et les migre sans suppression silencieuse ; un format inconnu est refusé
-                  sans mutation. Sauvegardes de secours et récupération configurables, versions de
-                  projet, archive de projet, relink des médias hors ligne par identité, projets
-                  ouverts en onglets dans une fenêtre unique.
+                  Pistes vidéo, audio et sous-titres ; coupes nettes, ajustements sans rupture,
+                  déplacements. On insère, on remplace, on découpe — et on revient en arrière quand
+                  on veut.
                 </p>
                 <div class="cap__tags">
-                  <span class="tag">luxobscura-project</span>
-                  <span class="tag">Versions</span>
-                  <span class="tag">Relink</span>
-                  <span class="tag">Onglets</span>
+                  <span class="tag">Timeline</span>
+                  <span class="tag">Coupes</span>
+                  <span class="tag">Retour</span>
                 </div>
               </div>
             </article>
@@ -513,20 +329,16 @@
             <article class="cap">
               <span class="cap__index">02</span>
               <div>
-                <h3 class="cap__title">Médias, proxys &amp; imports</h3>
+                <h3 class="cap__title">Monter par le texte</h3>
                 <p class="cap__body">
-                  Import vidéo (MP4, MOV, MKV, AVI), audio WAV et images PNG/JPEG, en lien ou copié
-                  dans le projet. Médiathèque à dossiers, collections dynamiques, colonnes et tri
-                  persistés ; source viewer avec In/Out, marqueurs et subclips. Proxys 540p ou 720p
-                  sans changer l’identité des sources. Un média VFR est détecté puis normalisé en CFR
-                  après accord explicite — jamais en silence. Une cadence indéterminée, plus de
-                  8 canaux audio ou des sous-titres embarqués sont refusés à l’import.
+                  La transcription se fait sur votre machine, en français comme en anglais. On
+                  cherche un mot, on coupe une phrase, on déplace un passage. Les silences et les
+                  hésitations sont signalés, jamais supprimés d’office.
                 </p>
                 <div class="cap__tags">
-                  <span class="tag">MP4 · MOV · MKV · AVI</span>
-                  <span class="tag">WAV</span>
-                  <span class="tag">Proxys</span>
-                  <span class="tag">VFR consenti</span>
+                  <span class="tag">Transcription</span>
+                  <span class="tag">Texte</span>
+                  <span class="tag">Silences</span>
                 </div>
               </div>
             </article>
@@ -534,21 +346,16 @@
             <article class="cap">
               <span class="cap__index">03</span>
               <div>
-                <h3 class="cap__title">Montage, timeline &amp; multicam</h3>
+                <h3 class="cap__title">Multicam</h3>
                 <p class="cap__body">
-                  Insert, overwrite, append, trim, ripple delete, split, déplacement ; modes Smart,
-                  Trim, Ripple Trim, Position, Range Selection, Split, Zoom et Hand. Pistes vidéo,
-                  audio, data et captions, marqueurs de séquence, sync lock, presets d’effets, de
-                  titres et de transitions, keyframes et undo/redo. Multicam : jusqu’à 16 angles,
-                  synchronisation par timecode, point d’entrée, marqueur, forme d’onde audio ou
-                  offset résolu ; viewer 4/9/16, commutation au clavier pendant la lecture, audio
-                  suivi ou fixe.
+                  Plusieurs caméras, un seul moment. Les angles se synchronisent, se regardent en
+                  grille et se remplacent en cours de lecture, sans casser le montage. Les choix
+                  restent en place.
                 </p>
                 <div class="cap__tags">
-                  <span class="tag">Timeline</span>
-                  <span class="tag">Keyframes</span>
-                  <span class="tag">Multicam 16 angles</span>
-                  <span class="tag">Undo/Redo</span>
+                  <span class="tag">Angles</span>
+                  <span class="tag">Grille</span>
+                  <span class="tag">Commutation</span>
                 </div>
               </div>
             </article>
@@ -556,21 +363,16 @@
             <article class="cap">
               <span class="cap__index">04</span>
               <div>
-                <h3 class="cap__title">Parole, texte &amp; sous-titres</h3>
+                <h3 class="cap__title">Color</h3>
                 <p class="cap__body">
-                  Transcription française et anglaise par modèles Whisper installés localement,
-                  vérifiés par SHA-256, avec segmentation des locuteurs et mots horodatés éditables ;
-                  l’analyse ne fait aucun appel réseau. Montage par texte : insérer, extraire,
-                  déplacer au curseur. Les coupes sur silences et hésitations sont proposées puis
-                  acceptées ou rejetées avant toute application. Script scène/ligne avec associations
-                  proposées, jamais imposées. Sous-titres SRT et WebVTT : import contrôlé, édition,
-                  styles pris en charge, incrustation ou sidecar à l’export.
+                  Exposition, contraste, courbes, teintes, masque de sujet, comparaison avec une
+                  image de référence. La lumière se règle sans quitter le montage, en SDR Rec.709 —
+                  le HDR, c’est autre chose.
                 </p>
                 <div class="cap__tags">
-                  <span class="tag">Transcription locale</span>
-                  <span class="tag">Montage par texte</span>
-                  <span class="tag">Script</span>
-                  <span class="tag">SRT · WebVTT</span>
+                  <span class="tag">Couleur</span>
+                  <span class="tag">Sujet</span>
+                  <span class="tag">Rec.709</span>
                 </div>
               </div>
             </article>
@@ -578,18 +380,14 @@
             <article class="cap">
               <span class="cap__index">05</span>
               <div>
-                <h3 class="cap__title">Audio &amp; mesure</h3>
+                <h3 class="cap__title">Audio</h3>
                 <p class="cap__body">
-                  Master stéréo ou 5.1 (L, R, C, LFE, Lrs, Rrs), bus et routage, sends pré/post-fader,
-                  gain, pan, mute, solo, meters par canal et master. Automation de gain et de pan par
-                  courbes multipoints (linéaire ou hold), copiables entre pistes. Stems audio par
-                  bus à l’export ; sorties WAV PCM 48 kHz en stéréo ou 5.1. Le monitoring — mix
-                  direct ou réduction d’écoute stéréo — ne modifie pas le projet.
+                  Stéréo ou 5.1, bus, envois, automatisation du gain et du panoramique, vumètres. Le
+                  son se range, s’écoute et part en stems sans bricolage.
                 </p>
                 <div class="cap__tags">
-                  <span class="tag">Stéréo · 5.1</span>
-                  <span class="tag">Bus &amp; sends</span>
-                  <span class="tag">Automation</span>
+                  <span class="tag">Stéréo</span>
+                  <span class="tag">5.1</span>
                   <span class="tag">Stems</span>
                 </div>
               </div>
@@ -598,20 +396,17 @@
             <article class="cap">
               <span class="cap__index">06</span>
               <div>
-                <h3 class="cap__title">Color &amp; suivi de sujet</h3>
+                <h3 class="cap__title">Générer un plan</h3>
                 <p class="cap__body">
-                  Node graph par clip : primaries (exposition, contraste, pivot, saturation,
-                  température, teinte), roues lift/gamma/gain/offset, courbes, qualifier et looks.
-                  Stills, références et LUT <code>.cube</code> importables ; scopes luma, RVB,
-                  vectorscope et alerte d’écrêtage calculés sur la frame courante ; comparaison,
-                  inspection 100 % et pixel sous le curseur. Tracking de sujet local (EdgeTAM)
-                  lorsqu’un fournisseur est packagé dans le build. Tout reste en SDR Rec.709.
+                  Quand un fournisseur est configuré, Lux génère un plan de quelques secondes à
+                  partir d’un texte ou d’une image. Rien ne part sans votre accord, le coût est
+                  annoncé avant, et le plan arrive dans la médiathèque — jamais tout seul dans la
+                  timeline.
                 </p>
                 <div class="cap__tags">
-                  <span class="tag">Nodes</span>
-                  <span class="tag">Courbes &amp; qualifier</span>
-                  <span class="tag">LUT .cube</span>
-                  <span class="tag">EdgeTAM</span>
+                  <span class="tag">Texte → vidéo</span>
+                  <span class="tag">Consentement</span>
+                  <span class="tag">Provenance</span>
                 </div>
               </div>
             </article>
@@ -619,20 +414,16 @@
             <article class="cap">
               <span class="cap__index">07</span>
               <div>
-                <h3 class="cap__title">Génération de plans, sous conditions</h3>
+                <h3 class="cap__title">Livrer</h3>
                 <p class="cap__body">
-                  Texte → vidéo et image → vidéo. fal.ai (cloud par défaut, activé si une clé est
-                  configurée), Kling 4.0 direct et runtime local Wan 2.2 via ComfyUI, désactivés par
-                  défaut. Catalogue et capacités publiés par l’application : toute combinaison hors
-                  matrice est refusée avant envoi. File persistante, plafonds par job et par mois,
-                  aucun réessai automatique d’un job payant. Le fichier reçu est vérifié puis importé
-                  dans la médiathèque avec sa provenance, sans insertion dans la timeline.
+                  MP4, MOV, MKV, masters ProRes ou sans perte, sous-titres à part ou incrustés.
+                  Chaque export est vérifié avant d’être déclaré terminé. Le projet s’échange en
+                  OpenTimelineIO.
                 </p>
                 <div class="cap__tags">
-                  <span class="tag">fal.ai</span>
-                  <span class="tag">Kling 4.0</span>
-                  <span class="tag">Wan 2.2 local</span>
-                  <span class="tag">Consentement</span>
+                  <span class="tag">Export</span>
+                  <span class="tag">Sous-titres</span>
+                  <span class="tag">Vérification</span>
                 </div>
               </div>
             </article>
@@ -640,21 +431,16 @@
             <article class="cap">
               <span class="cap__index">08</span>
               <div>
-                <h3 class="cap__title">Livraison &amp; échange</h3>
+                <h3 class="cap__title">Garder le fil</h3>
                 <p class="cap__body">
-                  Presets vidéo : YouTube 1080p, revue client et client 720p (H.264/AAC), master
-                  archive ProRes 4444 12 bits, master alpha et master sans perte FFV1 (MKV).
-                  Conteneurs MP4, MOV et MKV ; SDR Rec.709 uniquement. Résumé technique et préflight
-                  avant chaque lancement, file de jobs avec reprise, rapport de vérification du
-                  moteur. Captions incrustées ou en fichiers, timecode et fast start sur MP4/MOV.
-                  Échange OpenTimelineIO avec rapport de pertes. Accès MCP local opt-in pour lire le
-                  projet et exécuter des actions de montage gouvernées.
+                  Le projet est un fichier local, versionné, qui se rouvre sans perte. Les versions
+                  se nomment, les sauvegardes se récupèrent, un média déplacé se retrouve par son
+                  identité — jamais remplacé par un autre.
                 </p>
                 <div class="cap__tags">
-                  <span class="tag">ProRes 4444</span>
-                  <span class="tag">FFV1</span>
-                  <span class="tag">OTIO</span>
-                  <span class="tag">MCP local</span>
+                  <span class="tag">Projet local</span>
+                  <span class="tag">Versions</span>
+                  <span class="tag">Relink</span>
                 </div>
               </div>
             </article>
@@ -662,168 +448,25 @@
         </div>
       </section>
 
-      <section class="section" id="perimetre">
+      <section class="product-section" id="perimetre">
         <div class="wrap">
-          <div class="section-head" data-reveal>
+          <div class="product-section__head" data-reveal>
             <div class="section-head__aside">
-              <span class="section-head__index">04 / PÉRIMÈTRE</span>
+              <span class="section-head__index">03 / CE QU’IL NE FAIT PAS</span>
             </div>
-            <div>
-              <h2 class="section-head__title">Ce que Lux ne prétend pas faire.</h2>
-              <div class="section-head__body">
-                <p>
-                  Un outil se définit aussi par ce qu’il refuse. Voici ce qui n’entre pas dans son
-                  périmètre aujourd’hui — sans formule vague ni promesse de date. Ce qui n’est pas
-                  encore qualifié est déclaré comme tel.
-                </p>
-              </div>
-            </div>
+            <h2 class="product-section__title">Ce que Lux ne fait pas.</h2>
           </div>
 
           <div class="limits" data-reveal>
-            <p class="limit"><span>HDR, ACES/OCIO, wide gamut, RAW et finishing avancé : la livraison reste SDR Rec.709. Un projet qui référence <code>master-hdr</code> ou <code>aces_cg</code> est refusé à l’ouverture, sans conversion silencieuse.</span></p>
-            <p class="limit">Fiction scénarisée, broadcast, cinéma et VFX : non ciblés. Seule la transcription scène/ligne est retenue pour le logging, sans parcours long-form engagé.</p>
-            <p class="limit">AAF, EDL et FCPXML ne sont pas retenus : OpenTimelineIO est le format d’échange, avec rapport de pertes obligatoire. Le round-trip natif reste un parcours manuel.</p>
-            <p class="limit">TTML/IMSC, sous-titres fermés embarqués, packages réglementés (IMF, AS-11, DCP), traduction et clonage de voix.</p>
-            <p class="limit">Génération d’un film depuis un prompt, remplacement ou régénération d’un plan en place dans la timeline. La génération produit un média, jamais un montage.</p>
-            <p class="limit">Monitoring vidéo externe, surfaces matérielles, stylet, tactile, séquences d’images et interpolation de cadence.</p>
-            <p class="limit">Collaboration temps réel, stockage cloud imposé, audit trail d’entreprise, diff/merge automatique de timelines. Les rôles lecture/édition sont appliqués par l’application et ne protègent pas le fichier contre une édition directe.</p>
-            <p class="limit">Linux et macOS Intel ne sont pas pris en charge. Windows ARM64 n’est pas une cible de livraison.</p>
-            <p class="limit">La validation native des parcours complets, les appels réels aux fournisseurs de génération et le chemin MCP macOS restent à qualifier avant toute promesse de disponibilité générale.</p>
+            <p class="limit">Le HDR, l’ACES, le RAW et le finishing de cinéma. Lux livre en SDR Rec.709, et le dit.</p>
+            <p class="limit">La fiction, le broadcast et les VFX. Lux est fait pour la parole, le multicam et les formats courts.</p>
+            <p class="limit">Les échanges AAF, EDL et FCPXML. Lux parle OpenTimelineIO, avec un rapport de pertes.</p>
+            <p class="limit">Les sous-titres TTML, les packages IMF ou DCP, la traduction et le clonage de voix.</p>
+            <p class="limit">Un film monté à partir d’un prompt. La génération produit un plan, jamais un récit.</p>
+            <p class="limit">Le monitoring vidéo externe, le stylet, le tactile et les surfaces matérielles.</p>
+            <p class="limit">Le travail à plusieurs en temps réel et le nuage obligatoire. Les rôles lecture et édition sont là ; la collaboration distante viendra plus tard, si elle vient.</p>
+            <p class="limit">Linux et les Mac Intel. Lux vise Windows 11 et les Mac Apple Silicon.</p>
           </div>
-
-          <dl class="spec-table" data-reveal>
-            <div class="spec-row">
-              <dt>Windows</dt>
-              <dd><strong>Windows 11 x64.</strong> Cible V1. WebView2 et accélération matérielle selon ce que la bibliothèque média expose ; la campagne de validation native est décrite dans le dépôt.</dd>
-            </div>
-            <div class="spec-row">
-              <dt>macOS</dt>
-              <dd><strong>macOS arm64 (Apple Silicon).</strong> Cible V1 ; campagne de validation et signature décrites dans le dépôt. Aucun binaire Intel, aucun binaire Linux.</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Fenêtre</dt>
-              <dd>Fenêtre principale <strong>1440 × 900</strong>, minimum <strong>1200 × 760</strong>. Projets ouverts en onglets dans une fenêtre unique ; mise en page adaptée sur largeur réduite.</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Formats</dt>
-              <dd>Projet local <code>luxobscura-project</code> v10 (versions 1 à 10 migrées à l’ouverture). Import vidéo MP4, MOV, MKV, AVI (H.264, HEVC, MPEG-4, ProRes, DNxHD, VP9, AV1), audio WAV PCM, images PNG/JPEG. Export MP4, MOV, MKV, WAV, SRT et WebVTT.</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Langues</dt>
-              <dd>Interface et messages produit en <strong>français</strong> pour la V1 ; l’anglais est prévu en V2. Transcription française et anglaise.</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Réseau &amp; MCP</dt>
-              <dd>Ouvrir, monter, colorer, mixer et exporter fonctionnent <strong>hors ligne</strong>. Seuls la génération cloud et l’installation des modèles de transcription demandent le réseau, sur action explicite. Le serveur MCP local est désactivé par défaut, limité à deux instances, et n’est pas embarqué dans l’application.</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="section" id="assistance">
-        <div class="wrap">
-          <div class="section-head" data-reveal>
-            <div class="section-head__aside">
-              <span class="section-head__index">05 / ASSISTANCE</span>
-            </div>
-            <div>
-              <h2 class="section-head__title">Elle propose. Vous décidez.</h2>
-              <div class="section-head__body">
-                <p>
-                  Lux distingue ce qui se calcule localement, ce qui se transcrit sans réseau et ce
-                  qui génère — localement ou chez un fournisseur choisi, toujours sur consentement.
-                  Aucune de ces aides ne modifie le projet sans votre accord.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="assist-grid" data-reveal>
-            <article class="assist-card">
-              <p class="assist-card__label">Calculs &amp; analyse locale — sans réseau</p>
-              <h3 class="assist-card__title">Ce qui se calcule reste vérifiable.</h3>
-              <p class="assist-card__body">
-                Transcription française et anglaise par modèles Whisper et segmentation des
-                locuteurs installés dans le dossier applicatif, vérifiés par SHA-256 puis exécutés
-                sans aucun appel réseau. Propositions de coupes sur silences et hésitations à partir
-                du transcript et du signal rendu : les bornes restent dans les marges entre mots et
-                chaque proposition est acceptée ou rejetée avant application, en une transaction
-                annulable. Tracking de sujet local (EdgeTAM) lorsqu’il est packagé. Relink des
-                médias par identité, jamais par substitution silencieuse.
-              </p>
-            </article>
-
-            <article class="assist-card">
-              <p class="assist-card__label">Génération de plans — consentie, jamais implicite</p>
-              <h3 class="assist-card__title">Une proposition, jamais une mutation.</h3>
-              <p class="assist-card__body">
-                Un plan de 2 à 30 secondes selon les modèles publiés, à partir d’un texte ou d’une
-                image. Chaque job exige un consentement explicite, daté, lié au fournisseur, au
-                modèle, à la version des conditions et à l’empreinte SHA-256 de la requête. Le job
-                suit dans une file persistante ; le fichier téléchargé est vérifié, puis importé
-                comme média local avec sa provenance. Kling, fal et le runtime local se configurent
-                séparément ; aucune clé n’est écrite dans le projet, la file ou les journaux.
-              </p>
-            </article>
-          </div>
-
-          <dl class="spec-table" data-reveal>
-            <div class="spec-row">
-              <dt>Fournisseurs</dt>
-              <dd>
-                <strong>fal.ai</strong>, cloud par défaut, clé API dans le trousseau du système.
-                <strong>Kling 4.0 direct</strong>, désactivé par défaut : texte → vidéo et image →
-                vidéo, 3 à 30 s, 720p/1080p, 0,14 USD/s en 720p et 0,21 USD/s en 1080p.
-                <strong>Runtime local Wan 2.2 via ComfyUI</strong>, désactivé par défaut : un seul
-                modèle, 5 s, 720p, 24 fps, sans audio natif. Aucun poids n’est embarqué.
-              </dd>
-            </div>
-            <div class="spec-row">
-              <dt>Ce qui est envoyé</dt>
-              <dd>
-                Pour un fournisseur cloud : le prompt, l’image de référence éventuelle et les
-                paramètres publiés du modèle. Les clés API restent dans le trousseau du système et ne
-                sont jamais écrites dans le projet, la file ou les journaux. Le runtime local ne
-                transmet rien hors de la boucle locale.
-              </dd>
-            </div>
-            <div class="spec-row">
-              <dt>Consentement</dt>
-              <dd>
-                Explicite, daté, par job, par fournisseur, par modèle et par charge exacte (empreinte
-                SHA-256 de la requête). Un consentement de plus de <strong>24 h</strong>, incomplet
-                ou lié à une autre charge est refusé avant tout envoi. Changer de fournisseur, de
-                modèle ou de paramètre invalide l’accord précédent.
-              </dd>
-            </div>
-            <div class="spec-row">
-              <dt>Coût</dt>
-              <dd>
-                Estimation et plafonds par job et par mois saisis avant la première soumission ;
-                compteur tenu par utilisateur, hors du projet. Aucun job payant n’est réessayé
-                automatiquement. Kling 4.0 n’expose pas d’annulation distante documentée : la
-                facturation peut rester due. Ses résultats sont annoncés supprimés après 30 jours.
-              </dd>
-            </div>
-            <div class="spec-row">
-              <dt>Provenance</dt>
-              <dd>
-                Fournisseur, modèle, identifiant de requête, empreinte SHA-256 du prompt, prompt
-                (seulement sur acceptation explicite), graine éventuelle, date, version des
-                conditions, coût et date de consentement. Affichée en lecture seule dans
-                l’inspecteur et conservée dans un sidecar <code>.generation.json</code>.
-              </dd>
-            </div>
-            <div class="spec-row">
-              <dt>Sans fournisseur</dt>
-              <dd>
-                Ouvrir, importer, monter, colorer, mixer, exporter et relire restent possibles hors
-                ligne, sans configuration. La vue Generate reste vide tant qu’aucun fournisseur
-                n’est activé et configuré : aucun écran mort, aucun contrôle factice.
-              </dd>
-            </div>
-          </dl>
         </div>
       </section>
 
@@ -831,15 +474,16 @@
         <div class="wrap">
           <div class="section-head" data-reveal>
             <div class="section-head__aside">
-              <span class="section-head__index">06 / ESSAYER</span>
+              <span class="section-head__index">04 / ESSAYER</span>
             </div>
             <div>
-              <h2 class="section-head__title">Voir ce que le montage devient.</h2>
+              <h2 class="section-head__title">Envie de voir ce que ça donne ?</h2>
               <div class="section-head__body">
                 <p>
                   Lux Obscura est en version 0.1.0. Les téléchargements publics ne sont pas encore
-                  ouverts. Écrivez-nous : nous envoyons une version de test adaptée à votre
-                  plateforme, avec ses limites publiées.
+                  ouverts : écrivez-nous, on vous envoie la version qui correspond à votre machine,
+                  avec ses notes et ses limites. C’est une version de test — tout n’est pas encore
+                  qualifié, et on vous le dit.
                 </p>
               </div>
             </div>
@@ -851,8 +495,8 @@
               <p class="status__label">Version 0.1.0 — distribution sur demande</p>
               <p class="status__title">Un binaire par plateforme, sans compte ni abonnement.</p>
               <p class="status__body">
-                Précisez votre système dans votre message. Nous répondons avec la version
-                correspondante et ses notes de version.
+                Précisez votre machine dans votre message. On vous répond avec la version
+                correspondante.
               </p>
             </div>
             <a class="button button--gold" href="#contact">Écrire pour essayer <span class="button__arrow">→</span></a>
@@ -880,9 +524,8 @@
 
           <p class="downloads__note">
             Pas de compte, pas d’abonnement, pas de télémétrie. Vos projets et médias restent des
-            fichiers locaux. La génération par fournisseur est optionnelle et ne fonctionne que si
-            vous la configurez. Windows 11 x64 et macOS arm64 sont les deux plateformes ciblées ;
-            Linux et macOS Intel ne sont pas pris en charge.
+            fichiers locaux. La génération par un fournisseur est optionnelle et ne fonctionne que
+            si vous la configurez.
           </p>
         </div>
       </section>
@@ -891,14 +534,14 @@
         <div class="wrap">
           <div class="section-head" data-reveal>
             <div class="section-head__aside">
-              <span class="section-head__index">CONTACT</span>
+              <span class="section-head__index">05 / CONTACT</span>
             </div>
             <div>
-              <h2 class="section-head__title">Une question, un projet, une envie d’essayer ?</h2>
+              <h2 class="section-head__title">Parlons montage.</h2>
               <div class="section-head__body">
                 <p>
-                  Dites-nous où vous en êtes et sur quelle machine vous travaillez. Nous répondons
-                  personnellement.
+                  Un projet, une question, une idée encore floue ? Écrivez-nous. C’est une vraie
+                  personne qui lira, et qui vous répondra.
                 </p>
               </div>
             </div>
@@ -906,12 +549,12 @@
 
           <div class="contact-grid" data-reveal>
             <div class="contact-aside">
-              <p class="contact-kicker">Ars Aeterna</p>
-              <p class="contact-lead">Au service de celles et ceux qui racontent par l’image.</p>
+              <p class="contact-kicker">L’équipe</p>
+              <p class="contact-lead">Vous créez. On vous fait les outils.</p>
               <a class="contact-mail" href="mailto:bonjour@ars-aeterna.studio">bonjour@ars-aeterna.studio</a>
               <p class="contact-note">
-                Le formulaire ouvre votre logiciel de messagerie : vous confirmez l’envoi. Aucune
-                donnée n’est stockée sur ce site.
+                Le formulaire ouvre votre messagerie : vous relisez, vous envoyez. On ne garde rien
+                ici.
               </p>
             </div>
 
@@ -939,7 +582,7 @@
                 <textarea id="contact-message" name="message" rows="7" required></textarea>
               </div>
               <button class="button button--gold" type="submit">
-                Envoyer le message <span class="button__arrow">→</span>
+                Envoyer <span class="button__arrow">→</span>
               </button>
               <p class="form-status" data-contact-status role="status"></p>
               <noscript>
@@ -966,28 +609,28 @@
               </span>
             </a>
             <p class="footer__statement">
-              Un logiciel de montage vidéo local. Le plan, la parole, la lumière, le temps. Un
-              produit Ars Aeterna.
+              Un logiciel de montage vidéo local. Une parole, plusieurs caméras, un format court —
+              et le logiciel se fait oublier.
             </p>
           </div>
 
           <div class="footer__col">
             <h2>Explorer</h2>
             <ul>
-              <li><a href="#outil">L’outil</a></li>
-              <li><a href="#espaces">Les espaces</a></li>
-              <li><a href="#capacites">Capacités</a></li>
-              <li><a href="#perimetre">Périmètre</a></li>
-              <li><a href="#assistance">Assistance</a></li>
+              <li><a href="#intention">L’intention</a></li>
+              <li><a href="#capacites">Ce qu’il fait</a></li>
+              <li><a href="#perimetre">Ce qu’il ne fait pas</a></li>
+              <li><a href="#essayer">Essayer</a></li>
             </ul>
           </div>
 
           <div class="footer__col">
-            <h2>Essayer</h2>
+            <h2>Ars Aeterna</h2>
             <ul>
-              <li><a href="#essayer">Version de test</a></li>
-              <li><a href="#contact">Nous écrire</a></li>
-              <li><a href="mailto:bonjour@ars-aeterna.studio">bonjour@ars-aeterna.studio</a></li>
+              <li><a href="https://triton-it.github.io/ars-aeterna-website/#suite">Les autres logiciels</a></li>
+              <li><a href="https://triton-it.github.io/ars-aeterna-website/#societe">Comment on travaille</a></li>
+              <li><a href="https://triton-it.github.io/ars-aeterna-website/#convictions">Nos principes</a></li>
+              <li><a href="#contact">Contact</a></li>
             </ul>
           </div>
 
@@ -1003,7 +646,7 @@
 
         <div class="footer__bottom">
           <span>© <span data-year>2026</span> Ars Aeterna</span>
-          <span>Lux Obscura — le montage, sans détour</span>
+          <span>Des outils pour créer · Sans détour</span>
           <a href="#haut">Haut de page ↑</a>
         </div>
       </div>

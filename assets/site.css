@@ -4288,3 +4288,15 @@ code {
     grid-template-columns: 38px minmax(0, 1fr);
   }
 }
+
+/* Page produit — la section qui suit le héros n’a pas de double filet */
+
+.page-hero + .product-section {
+  border-top: 0;
+}
+
+.breadcrumb a + a::before {
+  content: "/";
+  margin-right: 9px;
+  color: var(--line-strong);
+}

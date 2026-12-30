@@ -1,11 +1,13 @@
 # Lux Obscura — site
 
-Site public de **Lux Obscura**, logiciel desktop de montage vidéo local édité par
-Ars Aeterna.
+Site public de **Lux Obscura**, logiciel de montage vidéo local édité par Ars
+Aeterna.
 
-Le site présente le produit sans discours commercial : périmètre réel, capacités
-vérifiées, limites publiées, fonctionnement de l’assistance et accès à une
-version de test sur demande.
+C’est une page de **présentation produit**, pas une documentation : elle reprend
+le ton simple et direct du site `ars-aeterna-website` — phrases courtes, pas de
+discours commercial, ce qui est là est dit, ce qui manque aussi. Les capacités
+citées sont vérifiées dans le dépôt `lux-obscura` ; les limites et l’état de
+version (0.1.0, distribution sur demande) sont publiés tels quels.
 
 ## Aperçu local
 
@@ -28,7 +30,7 @@ donnée n’est stockée sur le site.
 
 ```
 .
-├── index.html                 # page unique : outil, espaces, capacités, périmètre, assistance, essayer, contact
+├── index.html                 # page unique : héros, intention, ce que Lux fait, ce qu’il ne fait pas, essayer, contact
 ├── confidentialite.html
 ├── mentions-legales.html
 ├── 404.html
@@ -43,23 +45,39 @@ donnée n’est stockée sur le site.
 └── README.md
 ```
 
+## Ton et composition
+
+- **Héros** : le nom du produit, une phrase de promesse (« Le montage vidéo, sans
+  détour »), le schéma de la vue Montage et trois repères : pour qui, quel
+  territoire, quelle approche. Le fil d’Ariane et le pied de page renvoient au
+  site Ars Aeterna.
+- **L’intention** : « Un logiciel de montage. Pas un couteau suisse. » Trois
+  paragraphes sur les terrains choisis (parole, multicam, formats courts), le
+  local d’abord et l’assistance qui propose sans décider.
+- **Ce que Lux fait** : huit cartes courtes — Monter, Monter par le texte,
+  Multicam, Color, Audio, Générer un plan, Livrer, Garder le fil — avec des
+  étiquettes sobres, sans listes de réglages.
+- **Ce que Lux ne fait pas** : huit limites assumées, en une phrase chacune.
+- **Essayer** : version 0.1.0, distribution sur demande pour Windows 11 x64 et
+  macOS arm64, sans compte ni abonnement.
+- **Contact** : formulaire ouvrant la messagerie du visiteur, adresse
+  `bonjour@ars-aeterna.studio`.
+
 ## Contenu et sources
 
-Les textes sont tirés de la documentation du dépôt `lux-obscura` :
+Les textes s’appuient sur la documentation du dépôt `lux-obscura` :
 
-- `docs/parcours-et-capacites.md` : parcours, contrat projet, import, proxys,
-  sortie, limites opérationnelles et échange ;
-- `README.md` : vues Setup, Media, Generate, Edit, Color, Audio, Export, titres,
-  transcript, script, captions et MCP local ;
 - `docs/product-decisions.md` : positionnement (parole, multicam, contenus
   courts), plateformes, hors-périmètre V1 et décisions actées ;
+- `docs/parcours-et-capacites.md` : parcours, contrat projet, import, proxys,
+  sortie, limites opérationnelles et échange ;
+- `README.md` : vues, montage, titres, transcript, script, captions et MCP local ;
 - `docs/dev/div-05-validation.md` : parcours multicam (synchronisation, viewer
   multi-angles, commutation, export) ;
 - `docs/dev/ai-generation.md` : fournisseurs, consentement, plafonds, file,
   provenance et limites de la génération de plans ;
-- `docs/transcription-models.md` : modèles locaux, empreintes SHA-256 et
-  absence d’appel réseau pendant l’analyse ;
-- `docs/dev/mcp.md` : pont MCP local, opt-in et gouvernance.
+- `docs/transcription-models.md` : modèles locaux, empreintes SHA-256 et absence
+  d’appel réseau pendant l’analyse.
 
 Le schéma du héros est une illustration de la vue Montage (programme, timeline,
 pistes, sous-titres), pas une capture d’écran ; il est légendé comme tel.
